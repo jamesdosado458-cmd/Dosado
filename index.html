@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dosado | Personal Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<nav>
+    <div class="logo">DOSADO<span>.</span></div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <button class="theme-btn" onclick="changeTheme()">
+        Change Theme
+    </button>
+</nav>
+</header>
+
+<!-- HOME -->
+<main>
+<section class="container hero" id="home">
+
+    <div class="hero-text">
+        <p class="small-title">STUDENT • LEARNER • FUTURE PROFESSIONAL</p>
+
+        <h1>Hello, I'm <br>
+        <span>Dosado.</span></h1>
+
+        <p>
+        Welcome to my personal portfolio! This website
+        introduces who I am, my skills, my projects,
+        and my goals for the future. I enjoy learning
+        new things and improving myself every day.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+
+    <div class="profile">D.</div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<div class="container">
+
+    <div class="section-title">
+        <p class="small-title">GET TO KNOW ME</p>
+        <h2>About <span class="red">Me</span></h2>
+        <p>A little introduction about myself.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Who I Am</h3>
+            <p>
+            I am a student who enjoys learning new things
+            and discovering my abilities. I always try
+            my best in my studies and personal activities.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Philosophy</h3>
+            <p>
+            I believe that success comes from patience,
+            discipline, hard work, and confidence.
+            Every mistake is a chance to learn and improve.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+
+    <div class="section-title">
+        <p class="small-title">WHAT I'M LEARNING</p>
+        <h2>My <span class="red">Skills</span></h2>
+        <p>Skills that I continue to develop.</p>
+    </div>
+
+    <div class="skills">
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Creating webpage structures</p>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Designing and styling websites</p>
+        </div>
+
+        <div class="skill">
+            <h3>JavaScript</h3>
+            <p>Learning website interactions</p>
+        </div>
+
+        <div class="skill">
+            <h3>Creativity</h3>
+            <p>Developing new ideas</p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+<div class="container">
+
+    <div class="section-title">
+        <p class="small-title">MY WORK</p>
+        <h2>My <span class="red">Projects</span></h2>
+        <p>Some examples of my learning activities.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="card">
+            <div class="project-icon">&lt;/&gt;</div>
+            <h3>Personal Portfolio</h3>
+            <p>
+            A personal website that introduces myself
+            and displays my skills and goals.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="project-icon">✧</div>
+            <h3>Creative Web Design</h3>
+            <p>
+            A design project focused on colors,
+            layouts, and creativity.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="project-icon">{ }</div>
+            <h3>Interactive Website</h3>
+            <p>
+            A beginner project using JavaScript
+            to make a webpage interactive.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- GOALS -->
+<section id="goals">
+<div class="container">
+
+    <div class="goal-box">
+        <p class="small-title">LOOKING AHEAD</p>
+        <h2>My Goals</h2>
+
+        <p>
+        My goal is to finish my studies, improve my
+        knowledge, develop my computer skills, and
+        become successful in the future. I know that
+        achieving my dreams takes time, patience,
+        and hard work. I will continue learning and
+        doing my best every day.
+        </p>
+    </div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="about" id="contact">
+<div class="container">
+
+    <div class="section-title">
+        <p class="small-title">LET'S CONNECT</p>
+        <h2>Contact <span class="red">Me</span></h2>
+        <p>Feel free to send a message.</p>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="card">
+            <h3>Get in Touch</h3>
+            <p>Email: yourname@example.com</p>
+            <p>Location: Philippines</p>
+            <p>Portfolio: Student Project</p>
+        </div>
+
+        <div class="card">
+            <form id="contactForm">
+
+                <input type="text"
+                placeholder="Your Name" required>
+
+                <input type="email"
+                placeholder="Your Email" required>
+
+                <textarea
+                placeholder="Your Message"
+                required></textarea>
+
+                <button class="submit" type="submit">
+                    Send Message
+                </button>
+
+                <p id="message"></p>
+
+            </form>
+        </div>
+
+    </div>
+</div>
+</section>
+
+</main>
+
+<footer>
+    © 2026 <span>Dosado</span> | Personal Portfolio
+    <br>
+    Created with HTML, CSS and JavaScript.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
